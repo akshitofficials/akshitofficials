@@ -22,7 +22,6 @@
 <li>Developed an AI-powered Interview Preparation Platform.</li>
 <li>Practicing Java and Data Structures &amp; Algorithms.</li>
 <li>Exploring AI integration and modern full-stack technologies.</li>
-<li>First Position in Children's Science Congress at Block, District and State levels.</li>
 </ul>
 </td><td width="35%" align="center"><img src="https://raw.githubusercontent.com/akshitofficials/akshit-portfolio/main/assets/profile.png" width="230" alt="Akshit Aggarwal"/></td></tr>
 </table>
@@ -61,7 +60,6 @@
 
 <h2 align="center">🏆 Achievements &amp; Innovation</h2>
 
-- **Children's Science Congress:** First Position at Block, District and State levels.
 - **Smart Clean Boat:** Solar-assisted water-cleaning prototype using geared motors for movement on water and land.
 - **Smart Dustbin:** Multifunctional waste management and cleaning prototype.
 
