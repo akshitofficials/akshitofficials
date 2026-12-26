@@ -1,7 +1,11 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/akshitofficials/akshit-portfolio/main/assets/profile.png" width="145" alt="Akshit Aggarwal profile photograph"/>
+</p>
+
 <h1 align="center">Akshit Aggarwal</h1>
 <p align="center"><strong>Full Stack Developer · MERN Stack · Java & DSA</strong></p>
 <p align="center">
-  <a href="https://akshitofficials.github.io/akshit-portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://akshitofficials.github.io/akshit-portfolio/links.html">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/akshit05/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://leetcode.com/u/akshit2679/">LeetCode</a>
 </p>
