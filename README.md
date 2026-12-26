@@ -16,12 +16,13 @@
 <table width="100%">
 <tr><td width="65%" valign="middle">
 <h3>Building solutions through technology.</h3>
-<p>I'm <strong>Akshit Aggarwal</strong>, a Computer Science student and aspiring Full Stack Developer with hands-on MERN Stack project experience.</p>
+<p>I'm <strong>Akshit Aggarwal</strong>, a final-year Computer Science Engineering student and aspiring Full Stack Developer with hands-on MERN Stack project experience.</p>
+<p>I enjoy building responsive web applications, developing REST APIs, integrating AI capabilities and solving programming problems using Java and DSA.</p>
 <ul>
-<li>Building responsive web applications and REST APIs.</li>
-<li>Developed an AI-powered Interview Preparation Platform.</li>
-<li>Practicing Java and Data Structures &amp; Algorithms.</li>
-<li>Exploring AI integration and modern full-stack technologies.</li>
+<li>Foundation in MERN Stack, Java, OOP and DBMS.</li>
+<li>Completed industrial training in Java development.</li>
+<li>Interested in full-stack development and AI integration.</li>
+<li>Open to entry-level software development opportunities.</li>
 </ul>
 </td><td width="35%" align="center"><img src="https://raw.githubusercontent.com/akshitofficials/akshit-portfolio/main/assets/profile.png" width="230" alt="Akshit Aggarwal"/></td></tr>
 </table>
@@ -33,24 +34,29 @@
 <p align="center"><img src="https://skillicons.dev/icons?i=java,js,html,css&perline=8" alt="Programming Languages"/></p>
 
 <h3 align="center">Frontend Development</h3>
-<p align="center"><img src="https://skillicons.dev/icons?i=react,tailwind,vite&perline=8" alt="Frontend Development"/></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&perline=8" alt="Frontend Development"/></p>
 
 <h3 align="center">Backend Development</h3>
 <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express&perline=8" alt="Backend Development"/></p>
 
 <h3 align="center">Database</h3>
 <p align="center"><img src="https://skillicons.dev/icons?i=mongodb&perline=8" alt="Database"/></p>
+<p align="center">MongoDB · SQL</p>
 
 <h3 align="center">Development Tools</h3>
 <p align="center"><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm&perline=8" alt="Development Tools"/></p>
 <p align="center"><strong>REST APIs · JWT · Gemini AI · Arduino</strong></p>
+<h3 align="center">Core Computer Science</h3>
+<p align="center">Data Structures &amp; Algorithms · OOP · DBMS</p>
+<h3 align="center">React Fundamentals</h3>
+<p align="center">React Router · Context API · React Hooks</p>
 
 ---
 
 <h2 align="center">🚀 Featured Projects</h2>
 <table width="100%">
-<tr><td width="50%" valign="top"><h3 align="center">AI Interview Preparation Platform</h3><p>AI-powered interview preparation, personalized plans, skill gap analysis, JWT authentication and resume PDF generation.</p><p align="center"><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4" alt="Project stack"/></p><p align="center"><a href="https://github.com/akshitofficials/AI-Interview-Preparation-Platform"><img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View project"/></a></p></td>
-<td width="50%" valign="top"><h3 align="center">TechCart</h3><p>React electronics shopping demo with product search, category filtering, cart management and simulated checkout.</p><p align="center"><img src="https://skillicons.dev/icons?i=react,js,tailwind,vite&perline=4" alt="Project stack"/></p><p align="center"><a href="https://github.com/akshitofficials/TechCart"><img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View project"/></a></p></td></tr>
+<tr><td width="50%" valign="top"><h3 align="center">AI Interview Preparation Platform</h3><p>Full-stack platform for resume analysis and personalized interview preparation, using Gemini API for question generation, JWT authentication, REST APIs and resume PDF export.</p><p align="center"><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4" alt="Project stack"/></p><p align="center"><a href="https://github.com/akshitofficials/AI-Interview-Preparation-Platform"><img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View project"/></a></p></td>
+<td width="50%" valign="top"><h3 align="center">TechCart</h3><p>Responsive React e-commerce application with product search, filtering, cart management and simulated checkout. Uses React Router, Context API and React Hooks for navigation, state management and dynamic UI.</p><p align="center"><img src="https://skillicons.dev/icons?i=react,js,tailwind,vite&perline=4" alt="Project stack"/></p><p align="center"><a href="https://github.com/akshitofficials/TechCart"><img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View project"/></a></p></td></tr>
 <tr><td width="50%" valign="top"><h3 align="center">Personal Portfolio</h3><p>Responsive website showcasing technical skills, projects, certifications and achievements.</p><p align="center"><img src="https://skillicons.dev/icons?i=html,css,js&perline=4" alt="Project stack"/></p><p align="center"><a href="https://github.com/akshitofficials/akshit-portfolio"><img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View project"/></a></p></td>
 <td width="50%" valign="top"><h3 align="center">Smart Dustbin</h3><p>Arduino prototype with touch-free lid, Bluetooth mobility, gas detection and mopping mechanism.</p><p align="center"><img src="https://skillicons.dev/icons?i=arduino,cpp&perline=4" alt="Project stack"/></p><p align="center"><a href="https://github.com/akshitofficials/Smart-Dustbin"><img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View project"/></a></p></td></tr>
 </table>
@@ -58,7 +64,26 @@
 
 ---
 
-<h2 align="center">🏆 Achievements &amp; Innovation</h2>
+<h2 align="center">💼 Experience</h2>
+
+**Java Development Trainee — Pisoft Informatics Pvt. Ltd.**
+
+- Completed industrial training in Java programming, OOP and software development fundamentals.
+- Gained hands-on experience in debugging, application development and software design.
+
+---
+
+<h2 align="center">📜 Certifications &amp; Activities</h2>
+
+- **MERN Stack** — Apna College
+- **Data Structures &amp; Algorithms in Java** — Apna College
+- **Technical Instructor — Earn While Learn:** Taught computer hardware and IoT fundamentals through practical sessions.
+- **Smart India Hackathon (SIH):** Participation certificate for collaborative problem-solving.
+- **ED Mela Event Coordinator:** Managed event logistics, student coordination and stall operations.
+
+---
+
+<h2 align="center">💡 Hardware Innovation</h2>
 
 - **Smart Clean Boat:** Solar-assisted water-cleaning prototype using geared motors for movement on water and land.
 - **Smart Dustbin:** Multifunctional waste management and cleaning prototype.
