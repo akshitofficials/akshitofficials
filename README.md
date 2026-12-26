@@ -54,7 +54,4 @@ Arduino-based waste management prototype featuring touch-free lid operation, Blu
 
 ## GitHub Activity
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=akshitofficials&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshitofficials&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Most-used languages"/>
-</p>
+[View contributions and recent activity](https://github.com/akshitofficials#contribution-activity) · [Explore repositories](https://github.com/akshitofficials?tab=repositories)
