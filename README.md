@@ -8,11 +8,7 @@
 <h1 align="center">Hey there, I'm Akshit Aggarwal 👋</h1>
 <h3 align="center">Full Stack Developer | MERN Stack | Java & DSA</h3>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&height=55&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Java+%26+DSA;AI+Integrated+Web+Applications;Learning+Building+Growing" alt="Developer introduction"/></p>
-<p align="center">
-<img src="https://img.shields.io/github/followers/akshitofficials?label=Followers&style=for-the-badge&color=EF93C4&labelColor=242424&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/akshitofficials?affiliations=OWNER&label=Stars&style=for-the-badge&color=FF69B4&labelColor=242424&logo=github" alt="Stars"/>
-<img src="https://komarev.com/ghpvc/?username=akshitofficials&label=Profile+Views&color=EF93C4&style=for-the-badge" alt="Profile views"/>
-</p>
+
 
 ---
 
@@ -74,54 +70,6 @@
 <h2 align="center">🧠 Problem Solving</h2>
 <p align="center">Practicing Java and Data Structures &amp; Algorithms to strengthen logical thinking and coding skills.</p>
 <p align="center"><a href="https://leetcode.com/u/akshit2679/"><img src="https://img.shields.io/badge/LeetCode-242424?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a></p>
-
----
-
-<h2 align="center">🔥 GitHub Streak</h2>
-<p align="center"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=akshitofficials&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0"/>
-<img width="80%" src="https://streak-stats.demolab.com?user=akshitofficials&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=D63384" alt="GitHub streak"/>
-</picture></p>
-<h2 align="center">📈 Contribution Activity</h2>
-<p align="center"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=akshitofficials&bg_color=0D1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshitofficials&bg_color=FFFFFF&color=D63384&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution activity graph"/>
-</picture></p>
-<p align="center"><a href="https://github.com/akshitofficials#contribution-activity">View native GitHub contribution history</a></p>
-
-<!-- Contribution snake: create .github/workflows/snake.yml using the following configuration.
-Review third-party actions and pin trusted commit SHAs before enabling.
-name: Generate Contribution Snake
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: akshitofficials
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23FF69B4
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FF69B4
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-Uncomment the following section after successful workflow execution.
-<h2 align="center">Contribution Snake</h2>
-<p align="center"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akshitofficials/akshitofficials/output/github-contribution-grid-snake-dark.svg"/>
-<img width="100%" src="https://raw.githubusercontent.com/akshitofficials/akshitofficials/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
-</picture></p>
--->
 
 ---
 
