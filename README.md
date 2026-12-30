@@ -22,6 +22,7 @@
 <li>Foundation in MERN Stack, Java, OOP and DBMS.</li>
 <li>Completed industrial training in Java development.</li>
 <li>Interested in full-stack development and AI integration.</li>
+<li>Currently learning Generative AI with JavaScript, LangChain and Groq.</li>
 <li>Open to entry-level software development opportunities.</li>
 </ul>
 </td><td width="35%" align="center"><img src="https://raw.githubusercontent.com/akshitofficials/akshit-portfolio/main/assets/profile.png" width="230" alt="Akshit Aggarwal"/></td></tr>
@@ -50,6 +51,13 @@
 <p align="center">Data Structures &amp; Algorithms · OOP · DBMS</p>
 <h3 align="center">React Fundamentals</h3>
 <p align="center">React Router · Context API · React Hooks</p>
+
+---
+
+<h2 align="center">📚 Currently Learning — Generative AI</h2>
+<p align="center"><img src="https://img.shields.io/badge/LLMs-18181B?style=for-the-badge" alt="LLMs"/> <img src="https://img.shields.io/badge/LangChain-92702C?style=for-the-badge" alt="LangChain"/> <img src="https://img.shields.io/badge/Groq-18181B?style=for-the-badge" alt="Groq"/></p>
+<p align="center">Hands-on practice with LLM integration and streaming responses using Node.js. Next: chat memory, embeddings, vector databases and RAG.</p>
+<p align="center"><a href="https://github.com/akshitofficials/generative-ai-learning"><img src="https://img.shields.io/badge/View_Learning_Journey-92702C?style=for-the-badge&logo=github&logoColor=white" alt="View learning journey"/></a></p>
 
 ---
 
